@@ -1,2 +1,2 @@
 # goated-skills
-Accelerative agent skills software development and beyond
+Accelerative agent skills for software development and beyond
